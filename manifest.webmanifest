@@ -1,0 +1,12 @@
+{
+  "name": "库洛米的彩虹小转盘",
+  "short_name": "库洛米转盘",
+  "description": "给小朋友玩的幸运颜色小转盘。",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#e8d6ff",
+  "theme_color": "#7650c8",
+  "icons": [
+    { "src": "assets/kuromi-clean.png", "sizes": "800x800", "type": "image/png", "purpose": "any" }
+  ]
+}
